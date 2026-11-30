@@ -21,7 +21,7 @@ comprador. Modelo em Excel com abas de capa, inputs, modelo, outputs e médias s
 | CC-06 | Custo da dívida | Spread sintético setorial, abaixo do custo bancário efetivo |
 | CC-07 | Estrutura com escudo zero | D/V-alvo setorial com lucro presumido (t = 0) |
 | IM-01 | Regime | Lucro presumido no horizonte, com a transição da LC 224/2025 |
-| CG-01 | Caixa no capital de giro | Percentual da receita líquida (Koller) no início; depois, caixa zero no giro e todo o caixa na ponte |
+| CG-01 | Caixa mínimo | Percentual da receita líquida (Koller) |
 | QR-02 | Receita com risco de descontinuidade | Contrato relevante excluído do EBITDA normalizado |
 | PC-01 | Atingir meta | Premissa operacional do cenário do comprador calibrada sobre um EV-alvo |
 | PC-02 | Sinergias | Embutidas nos drivers operacionais |

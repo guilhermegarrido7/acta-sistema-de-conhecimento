@@ -120,8 +120,9 @@ Sempre checar se o ativo imobilizado utilizado no cálculo do capital investido 
 O capital que a operação consome:
 
 ```
-CAPITAL DE GIRO OPERACIONAL         ← sem caixa: 100% do caixa e aplicações vai para a dívida líquida
-    Contas a receber de clientes
+CAPITAL DE GIRO OPERACIONAL
+    Caixa operacional mínimo        ← só o necessário para girar; o resto é excesso de caixa
+  + Contas a receber de clientes
   + Estoques
   + Adiantamentos a fornecedores
   + Impostos a recuperar (operacionais), inclusive IRPJ/CSLL antecipado e saldo negativo a compensar em até 12 meses
@@ -142,25 +143,14 @@ CAPITAL DE GIRO OPERACIONAL         ← sem caixa: 100% do caixa e aplicações 
 = CAPITAL INVESTIDO OPERACIONAL
 ```
 
-**Caixa: 100% fora do capital de giro.** A convenção da casa é o capital de giro não-caixa
-(Damodaran; Rosenbaum e Pearl; prática dominante em M&A e laudos no Brasil). Todo o caixa e
-aplicações financeiras fica fora do capital de giro e do capital investido, e é abatido por inteiro
-da dívida líquida. Não há "caixa operacional mínimo" dentro do capital de giro nem projeção de caixa
-mínimo como percentual da receita. O caixa serve à operação, mas é tratado na dívida líquida, e a
-receita financeira que ele gera sai do NOPAT.
-
-- **Exceção: caixa restrito.** Depósito bloqueado, garantia de empréstimo, saldo mínimo exigido por
-  covenant e conta vinculada não são sacáveis, então **não abatem a dívida líquida**. Classifique
-  pela natureza (depósito judicial é ativo não operacional e se trata junto com a contingência;
-  garantia financeira acompanha a dívida que garante) e registre.
-- **Efeito sobre os números.** Sem caixa no denominador, o capital investido é menor e o ROIC maior
-  que na base Koller, que mantém cerca de 2% da receita de caixa operacional no capital de giro. O
-  EV sai maior e a dívida líquida abate mais. O equity value tende ao mesmo valor se a base for
-  aplicada com consistência. O que muda é a comparabilidade: benchmark de ROIC e múltiplo só vale na
-  mesma base.
-- **Alternativa Koller.** Só quando o usuário pedir, ou quando comparáveis e benchmark estiverem
-  nessa base. Registre na matriz CG-01 e use a mesma base no capital investido, na projeção, na ponte
-  e nos comparáveis.
+**Caixa operacional mínimo.** O erro mais comum do mid-market: jogar o caixa inteiro no capital
+investido, o que infla o denominador e afunda o ROIC. Empresa familiar frequentemente acumula caixa
+como poupança do sócio, não como capital de giro. Estime o mínimo operacional por dias de custo
+caixa (tipicamente 5 a 20 dias, conforme sazonalidade e prazo de recebimento) e trate o excedente
+como **excesso de caixa**, que sai do capital investido e entra no bridge de EV para equity value.
+Caixa restrito (depósito bloqueado, garantia de empréstimo, saldo mínimo de covenant) não é excesso
+de caixa: não abate a dívida líquida e se classifica pela natureza.
+Pergunte ao usuário qual critério ele quer adotar e registre-o; não escolha calado.
 
 **Contingências.** Provisão para contingência trabalhista ou tributária não é passivo operacional de
 giro: é equivalente de dívida. Sai daqui e entra nos fundos investidos.
@@ -193,7 +183,7 @@ DÍVIDA LÍQUIDA
   + Passivo de arrendamento (CPC 06 R2 / IFRS 16)
   + Provisão para contingências (provável, não a remota)
   + Mútuos com sócios e partes relacionadas
-  − Caixa e aplicações financeiras (100%, exceto caixa restrito)
+  − Excesso de caixa e aplicações financeiras
 
 + PATRIMÔNIO LÍQUIDO
     Capital social + reservas + lucros acumulados + AAP − dividendos a pagar
@@ -236,7 +226,7 @@ O modelo da casa traz essa checagem explícita, com a convenção de sinal inver
 1. Uma conta foi classificada em duas perspectivas ao mesmo tempo, ou em nenhuma.
 2. O balanço recebido não fecha, e isso acontece mais do que se admite em mid-market. Confira
    Ativo = Passivo + PL antes de acusar a sua classificação.
-3. O caixa ficou fora do capital investido mas não foi abatido da dívida líquida, ou o inverso.
+3. Excesso de caixa foi subtraído do capital investido mas não somado aos fundos investidos.
 4. Um equivalente de dívida ficou dentro do capital de giro operacional.
 5. O IRPJ/CSLL a recolher ficou como item não operacional nos fundos, sem contrapartida no capital
    de giro.
@@ -255,7 +245,7 @@ na frente do comprador.
 4. As limitações: o que não foi possível classificar por falta de analítico.
 5. A confirmação de que histórico e projetado usam a mesma base de capital (bruta ou líquida) e de
    NOPAT, e a decisão sobre arrendamentos registrada no checkpoint.
-6. A base adotada para o caixa (CG-01) e a classificação do IRPJ/CSLL a recolher e do diferido
+6. O caixa mínimo adotado (CG-01) e a classificação do IRPJ/CSLL a recolher e do diferido
    (RC-04), com o saldo em atraso separado do float corrente.
 
 ## Matriz de decisões
@@ -266,7 +256,7 @@ Base do capital investido, base do NOPAT histórico e arrendamentos (CPC 06 R2):
 ## Red flags para levantar aqui
 
 - Balanço que não fecha, ou que fecha por conta de "outros" com saldo relevante.
-- Caixa acima de 3 meses de custo caixa. Não distorce o ROIC (está na dívida líquida), mas confirme quanto é livre e quanto é restrito.
+- Caixa acima de 3 meses de custo caixa sem justificativa operacional.
 - Contas a receber crescendo muito acima da receita; ver `capital-de-giro-e-capex`.
 - Ajuste de fechamento lançado contra conta de sócios ou lucros acumulados, sem passar pela DRE do
   período. Não entra no NOPAT nem no EBITDA: trate na ponte, registre a composição, o status de cada

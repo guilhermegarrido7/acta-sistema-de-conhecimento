@@ -48,7 +48,7 @@ NCG                 = ativo operacional circulante − passivo operacional circu
 ΔNCG                = NCG do ano − NCG do ano anterior     ← é isto que entra no FCFF
 ```
 
-A NCG **exclui caixa e aplicações** (100% na dívida líquida; ver `reorganizacao-contabil` e CG-01) e
+A NCG **inclui o caixa mínimo operacional** e exclui o excedente (ver `reorganizacao-contabil` e CG-01) e
 **inclui a posição líquida de IRPJ/CSLL**: o a recolher no passivo operacional e o a recuperar
 em até 12 meses no ativo operacional circulante.
 
@@ -211,7 +211,7 @@ do aluguel a valor de mercado em perpetuidade (ver `qualidade-de-resultados`, fa
 
 ## Matriz de decisões
 
-Caixa e tributos no capital de giro (CG-01 e CG-02): [references/matriz-de-decisoes.md](references/matriz-de-decisoes.md). O
+Caixa mínimo operacional e IBS/CBS no capital de giro (CG-01 e CG-02): [references/matriz-de-decisoes.md](references/matriz-de-decisoes.md). O
 CapEx unitário por driver físico é do modelo de negócio e fica no checkpoint do engajamento.
 
 ## Próximo passo

@@ -141,6 +141,12 @@ custo de prêmio e retenção. Risco conhecido na diligência tende a ficar fora
 disponibilidade, custo e exclusões no mid-market variam com setor e porte (a confirmar com corretor
 em cada mandato). Compare em reais com escrow e cap; não é solução padrão.
 
+## Alvo com passivo herdado
+
+Compra de quotas, trespasse e compra de ativos tratam o passivo de formas diferentes. Com passivo
+relevante, recomende transação com a PGFN antes da venda, depósito em garantia e indenização:
+[references/estrutura-com-passivo-herdado.md](references/estrutura-com-passivo-herdado.md).
+
 ## Condições precedentes e o CADE
 
 Condições típicas: aprovação do CADE e de agência setorial, anuência de terceiros (contrato com

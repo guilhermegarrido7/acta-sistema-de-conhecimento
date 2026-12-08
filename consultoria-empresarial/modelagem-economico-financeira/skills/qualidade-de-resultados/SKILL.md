@@ -198,6 +198,16 @@ Sinais de que o EBITDA reportado já é frágil antes de qualquer ajuste:
    mandato e mostra ao vendedor que a normalização foi analítica.
 5. A base do EBITDA sobre a qual o múltiplo é aplicado, igual à da fonte do múltiplo.
 
+## Classificação do ajuste e CMV em lote
+
+Todo ajuste é classificado em Comprovado, Indício ou Hipótese, e só o comprovado e material entra no
+EBITDA ajustado. CMV lançado em lotes retroativos é normalizado pela taxa dos meses fechados do
+mesmo ano, com o estoque reduzido no mesmo valor. Ano com ajuste contra o patrimônio líquido fica
+fora da base. Acordos e perdas judiciais ficam abaixo do EBITDA. Pró-labore e aluguel sem documento
+viram pendência. EBITDA contábil e ajustado aparecem sempre separados, com a tabela original ×
+ajustado item a item. Detalhe:
+[references/classificacao-e-normalizacao.md](references/classificacao-e-normalizacao.md).
+
 ## Matriz de decisões
 
 Base do EBITDA do múltiplo e receita com risco de descontinuidade:

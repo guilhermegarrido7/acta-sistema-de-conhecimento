@@ -209,6 +209,13 @@ do aluguel a valor de mercado em perpetuidade (ver `qualidade-de-resultados`, fa
    incremental, ramp-up, margem.
 6. Os red flags encontrados, com a leitura de cada um.
 
+## Dias na data-base e CapEx com ociosidade
+
+No ano 1, use os dias da data-base. No ano final, a média histórica sem os anos anômalos, com
+transição linear. Tributos no giro separados por regime. Com capacidade ociosa, CapEx igual à
+depreciação. Detalhe:
+[references/dias-na-data-base-e-capex-ocioso.md](references/dias-na-data-base-e-capex-ocioso.md).
+
 ## Matriz de decisões
 
 Caixa mínimo operacional e IBS/CBS no capital de giro (CG-01 e CG-02): [references/matriz-de-decisoes.md](references/matriz-de-decisoes.md). O

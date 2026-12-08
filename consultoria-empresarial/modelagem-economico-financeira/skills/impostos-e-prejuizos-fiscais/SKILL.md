@@ -243,6 +243,13 @@ usa o regime de 2033, e não a última alíquota do plano da empresa.
 8. A confirmação de que o `t` do custo da dívida segue o mesmo regime da linha de impostos
    ([references/matriz-de-decisoes.md](references/matriz-de-decisoes.md), IM-01).
 
+## Presumido do perímetro e ano parcial
+
+Perímetro no Lucro Presumido é simplificação declarada. O acréscimo de presunção só vale acima de
+R$ 5 milhões no ano, com a CSLL ponderada pelos meses. O IRPJ do ano se apura pelo ano inteiro, e o
+período parcial sai por diferença (set a dez = ano menos o realizado). Detalhe:
+[references/presumido-do-perimetro-e-ano-parcial.md](references/presumido-do-perimetro-e-ano-parcial.md).
+
 ## Próximo passo
 
 `projecao-e-cenarios` para amarrar a linha de impostos aos drivers, e `valor-terminal`, onde a

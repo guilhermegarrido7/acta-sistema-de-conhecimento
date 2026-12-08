@@ -181,6 +181,13 @@ Esta skill só vale até a data de corte. Antes de usar, confira:
 Fontes, decisões e o que não foi encontrado:
 [references/fontes-e-jurisprudencia.md](references/fontes-e-jurisprudencia.md).
 
+## Alimentação corporativa e crédito do cliente
+
+Alimentação para pessoa jurídica sob contrato está fora do regime de bares e restaurantes. O
+crédito do cliente regular e a ausência de crédito do cliente do Simples definem a absorção, que é
+de 100% para quem não credita. Alíquotas entram como premissa, com a fonte. Detalhe:
+[references/alimentacao-corporativa-e-credito-do-cliente.md](references/alimentacao-corporativa-e-credito-do-cliente.md).
+
 ## Próximo passo
 
 `impostos-e-prejuizos-fiscais` para IRPJ, CSLL e prejuízo fiscal. `projecao-e-cenarios` para o repasse

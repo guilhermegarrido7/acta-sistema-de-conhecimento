@@ -44,7 +44,7 @@ O número que aparece em vários slides tem uma linha por slide, com o mesmo `id
 
 | Saída do modelo | Capítulo e tópico |
 |---|---|
-| Resumo de resultados (EV, equity, faixa) | I. Sumário executivo; IV. Sumário do valuation |
+| Resumo de resultados (EV por cenário, equity) | I. Sumário executivo e IV. painel por cenário (cópia do Sumário executivo) |
 | DRE histórica e normalização | II. Demonstrativo de Resultado; Normalização de EBITDA |
 | Capital investido e fundos investidos | II e IV. Capital investido operacional e fundos investidos |
 | ROIC histórico e projetado | II. Análise histórica de ROIC |

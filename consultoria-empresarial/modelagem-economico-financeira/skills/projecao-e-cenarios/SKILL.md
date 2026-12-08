@@ -236,6 +236,14 @@ um número inicial menor.
 7. Onde a sua projeção divergiu do plano do vendedor, e o número que sustenta a divergência.
 8. O registro no checkpoint de cada decisão da matriz, com o ID do bloco.
 
+## Receita por carteira de contratos
+
+Receita = contratos da carteira (reajuste contratual, IPCA na falta de cláusula, volume constante) +
+restante (volume de mercado × IPCA) + novos contratos (só no otimista). Churn, participação de
+mercado, PAT e RAIS ficam descartados por base curta. Maior cliente perdido é tratado como
+substituído, e isso é declarado nos três cenários. Detalhe:
+[references/receita-por-carteira-de-contratos.md](references/receita-por-carteira-de-contratos.md).
+
 ## Matriz de decisões
 
 Atingir meta, sinergias no cenário do comprador e ano corrente parcialmente realizado (PC-01 a PC-03):

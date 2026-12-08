@@ -116,6 +116,10 @@ décadas para se aproximar do WACC.
 | **RONIC entre o atual e o WACC** | convergência parcial | Quando a barreira existe e se desgasta. Exige declarar para quanto converge. |
 | **RONIC ≈ ROIC atual** | mantém o spread no capital novo | Só com barreira estrutural documentada, e **obrigatoriamente acoplado a um `g` economicamente modesto**. RONIC alto com `g` alto é a combinação que produz valor implausível. |
 
+Quando o ROIC médio do setor, em dado de mercado, fica abaixo do WACC, adote RONIC = WACC e diga no
+texto que `g` passa a ter efeito quase nulo (`references/erros-e-peso-do-terminal.md`). `g` é o IPCA
+de longo prazo.
+
 A tese de CAP da skill `diagnostico-de-roic` **é** o argumento aqui. As duas precisam dizer a mesma
 coisa: se o deck afirma barreira permanente, precisa nomear qual.
 

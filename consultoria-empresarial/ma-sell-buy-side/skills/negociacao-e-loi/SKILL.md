@@ -225,6 +225,9 @@ com que auditoria · **cláusulas de proteção** (o comprador se compromete a n
 que gera a métrica, a manter investimento mínimo, a não realocar receita) · o que acontece se o
 comprador vender a empresa antes do fim do período · e o tratamento em caso de disputa.
 
+Alvo com passivo herdado: a estrutura da transação (quotas, trespasse ou ativos) muda o preço e o
+risco. Ver `spa-signing-e-closing`, `references/estrutura-com-passivo-herdado.md`.
+
 ## Exclusividade
 
 O comprador vai pedir exclusividade para fazer diligência. Conceder cedo demais é o erro mais custoso

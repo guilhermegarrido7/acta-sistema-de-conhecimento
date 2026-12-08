@@ -269,6 +269,13 @@ matriz desloca a conversa para onde dentro do intervalo, que é uma conversa mel
 7. A sensibilidade, com o intervalo defensável e o ponto central.
 8. O registro de cada decisão da matriz no checkpoint do engajamento, com o ID do bloco.
 
+## Presumido sem escudo, porte e dívida subsidiada
+
+Lucro Presumido não tem escudo, então WACC = Ku. Prêmio de porte não aplicado vai com
+justificativa. Dívida subsidiada fica fora do Kd. Kd sintético pelo ICR. IPCA de longo prazo pelo
+Focus. Detalhe:
+[references/presumido-porte-e-divida-subsidiada.md](references/presumido-porte-e-divida-subsidiada.md).
+
 ## Matriz de decisões
 
 As decisões discricionárias desta etapa (moeda, Rf, ERP, porte, DLOM, Kd, estrutura de capital com

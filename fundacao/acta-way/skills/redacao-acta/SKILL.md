@@ -151,7 +151,7 @@ argumento completo, o deck está certo. Se entregam um índice, está errado.
 | `Evolução da receita` | `A receita cresceu 14% a.a. em quatro anos, toda ela em dois clientes` |
 | `Matriz de riscos` | `Sete dos 34 riscos concentram 80% da exposição financeira` |
 | `Processo de compras` | `Compras abaixo de R$ 5 mil não passam por cotação, e são 61% do volume` |
-| `Considerações finais` | (o slide não deveria existir. Ver seção 2) |
+| `Considerações finais` | (em geral o slide não deveria existir. Exceção: o relatório de valuation, seção 9) |
 
 A forma: **o achado, mais o que ele implica.** Uma linha, duas no máximo. Sem ponto final quando é
 frase única de título, com ponto quando são duas frases.
@@ -234,6 +234,36 @@ texto corrido. Quatro páginas de marcadores é um índice, não uma análise.
 7. Negrito contado. Mais de um por seção, reescreva a frase.
 8. Nenhum nome de pessoa. Papel no lugar do nome.
 9. Nenhum parágrafo de conclusão genérica no fim.
+10. Em deck e relatório de valuation, as regras R1 a R17 da seção 9.
+
+## 9. Regras de relatório e de deck
+
+Aprendidas em mandatos de valuation. Valem para slide e para relatório em Word. O padrão de parecer
+(T1 a T13 e B1 a B12) está em
+[references/benchmark-parecer-economico.md](references/benchmark-parecer-economico.md).
+
+| # | Regra |
+|---|---|
+| R1 | Sem ponto e vírgula. Cada ideia vira uma frase separada por ponto. Em enumeração dentro do parágrafo, usar "(i)... (ii)..." separados por vírgula, ou lista |
+| R2 | Nunca "ponte" sozinho. Escrever "ponte de EV para equity value" |
+| R3 | Rótulo de tópico termina em dois-pontos e fica em negrito. Tópico longo vira subtópicos a), b), c) |
+| R4 | Termo em inglês em itálico (*Enterprise Value*, *equity value*, *valuation*, *FCFF*, *WACC*, *capex*, *split payment*, *spread*, *rating*, *benchmark*). EBITDA, ROIC e NOPAT ficam sem itálico |
+| R5 | "Enterprise Value", nunca "valor da operação" |
+| R6 | A fonte é "Companhia" ou a fonte primária de mercado. Nunca data room, nome de arquivo ou modelo |
+| R7 | Afirmar só com evidência. Se a informação falta nos documentos, escrever "não foi encontrada informação de...". Inferência é declarada como inferência |
+| R8 | A versão final não tem "a confirmar", "XXXX", "[A DEFINIR]" nem "a decidir". O que falta vai para o slide de Pendências ou ganha a redação final |
+| R9 | Um termo por conceito. "Contratos da carteira". "EBITDA contábil" e "EBITDA ajustado" sempre com o qualificador |
+| R10 | Dívida detalhada por credor, natureza e valor, nunca só "veículos" |
+| R11 | O texto descreve a mecânica que o modelo de fato executa, conferida na fórmula |
+| R12 | O mesmo conteúdo não aparece em dois slides. O resumo remete ao detalhe |
+| R13 | Quando o período de um dado difere do período do balancete, entra um "Disclaimer:" com o efeito quantificado |
+| R14 | Indicadores de natureza diferente comparados lado a lado levam ressalva (margem operacional × margem EBITDA) |
+| R15 | Não citar outro cliente nem outro *valuation* como precedente |
+| R16 | Sem superlativo sem evidência |
+| R17 | Texto justificado. Nota numerada no formato "Nota (1):" |
+
+Considerações finais é slide próprio **só no relatório de valuation**, como último slide de
+Resultados. Ele recapitula cada conclusão com o seu número, na ordem dos capítulos.
 
 ## Próximo passo
 

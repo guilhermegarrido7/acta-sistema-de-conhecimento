@@ -52,7 +52,7 @@ Cores de texto observadas: `#262626` no corpo, `#595959` em texto secundário, `
 | Linha de mensagem | Texto logo abaixo da régua superior, ou primeiro bullet do corpo | Uma frase com número e fonte |
 | Caixa de metodologia | Bloco lateral, título em Rawline SemiBold teal, 2 a 4 frases | Antes de todo resultado |
 | Tabela histórico + projetado | Estilo "No Style, No Grid", cabeçalho navy `#334E6F` com texto branco | Formatação explícita célula a célula |
-| Barra de conclusão | Faixa no rodapé do corpo com a faixa de valor | Só no Sumário executivo e no Sumário do valuation |
+| Barra de conclusão | Faixa no rodapé do corpo com o valor por cenário | Só no Sumário executivo e no painel por cenário dos Resultados |
 | Chip numerado | Retângulo teal com texto branco | Sequência de passos ou de transações |
 | Football field | Barras horizontais por método, com rótulos nos extremos | Ordem fixa dos métodos |
 

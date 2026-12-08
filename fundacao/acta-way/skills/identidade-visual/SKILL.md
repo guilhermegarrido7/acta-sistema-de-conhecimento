@@ -143,7 +143,9 @@ Tipografia do tema: **Rawline** no corpo e **Rawline SemiBold** em título e ên
 Divisor de capítulo no layout de divisor do tema (teal no tema PowerPoint; petróleo fora dele), com o
 numeral e o título, sem conteúdo analítico. Nenhum
 elemento fora do placeholder do layout: caixa de texto solta é o que quebra o deck na primeira
-revisão.
+revisão. Deck editado pelo usuário não é reconstruído, tabela de premissas leva borda teal, rótulo de
+barra pequena vai por fora em preto, e há uma variante de texto e evidência: ver
+[references/powerpoint-edicao-e-layouts.md](references/powerpoint-edicao-e-layouts.md).
 
 **Word.** Título em `#222222`, corpo em `#333333`. Verde só em título de seção e em filete, e sempre
 o teal. Tabela com cabeçalho em fundo teal e texto branco, corpo sem preenchimento, linha divisória

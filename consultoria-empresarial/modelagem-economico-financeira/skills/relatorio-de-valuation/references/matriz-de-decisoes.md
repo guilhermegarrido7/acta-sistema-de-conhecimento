@@ -24,9 +24,24 @@ Conteúdo mínimo do apêndice em `arquitetura-do-relatorio.md`, seção V.
 
 | Alternativa | Status |
 |---|---|
-| Título-asserção em todo slide | Descartada para o relatório de valuation; mantida em teaser e IM |
+| Título-asserção em todo slide | Descartada para o relatório de valuation, mantida em teaser e IM |
 | Asserção em slide de achado, tópico em slide técnico | Descartada: fronteira ambígua |
-| **Título por tópico em duas linhas (capítulo / tópico) e linha de mensagem com número e fonte** | **Padrão da casa** |
+| Linha de mensagem em todo slide de conteúdo | Descartada: repete o título em slide de premissa e de resultado |
+| **Título por tópico em duas linhas (capítulo / tópico), com linha de mensagem com número e fonte só no Sumário executivo e em A Companhia e drivers de valor** | **Padrão da casa** |
 
-**Exemplo registrado.** Caso A: títulos por tópico no padrão "Capítulo / Tópico"; a linha de mensagem
-ainda não era padronizada.
+**Exemplo registrado.** Caso A: títulos por tópico no padrão "Capítulo / Tópico". Caso B: linha de
+mensagem só nos dois primeiros capítulos.
+
+## RV-03 · Método e apresentação do resultado
+
+| Alternativa | Status |
+|---|---|
+| Triangulação obrigatória (múltiplos, transações e DCF) com faixa de ±% e *football field* | Padrão quando há comparáveis e transações com amostra defensável |
+| **DCF por perpetuidade como método único, com a justificativa no slide de metodologia, e cenários de receita no lugar da faixa de ±%** | **Permitido** quando não há amostra defensável de múltiplos |
+| Método único sem justificativa | Descartada |
+
+O resultado vem em painel por cenário (barras de EV, cenário base com borda tracejada). O slide de
+Resultados é cópia idêntica do Sumário executivo. Ver `triangulacao-e-faixa`.
+
+**Exemplo registrado.** Caso B: DCF por perpetuidade, três cenários de receita, painel por cenário no
+lugar do *football field*.

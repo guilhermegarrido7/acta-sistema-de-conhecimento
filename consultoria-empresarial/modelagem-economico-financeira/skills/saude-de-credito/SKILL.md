@@ -173,6 +173,13 @@ reperfilada antes do processo, ou o comprador vai precificar o risco. Melhor des
 - **Dívida em outra empresa do grupo garantida pelo alvo.** O perímetro da transação não protege o
   alvo de garantia prestada a terceiro.
 
+## Solvência como lastro do crescimento
+
+Quando o alvo carrega passivo fiscal relevante, calcule **passivo fiscal ÷ EBITDA** e a liquidez
+corrente com e sem esse passivo. Esse par é o lastro da premissa de crescimento: crescimento projetado
+com passivo fiscal próximo do EV só se sustenta se a solvência mostrar que a operação o paga. O
+resultado vai para o apêndice de solvência do relatório (`relatorio-de-valuation`).
+
 ## O que entregar
 
 1. Alavancagem, cobertura sobre EBITA, EBITDAR quando aplicável, e liquidez, histórico e projetado.

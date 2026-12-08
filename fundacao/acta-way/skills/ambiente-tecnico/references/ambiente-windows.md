@@ -246,3 +246,34 @@ Quando o arquivo pode mudar enquanto você trabalha, na ordem:
 6. Se o arquivo não mudou, diga ao usuário para salvar e fechar.
 
 Complementa a seção 3.
+
+### 10.6 PowerPoint depois da edição manual do usuário
+
+Depois que o usuário edita o deck, o script de geração **não o reconstrói**. Edite o arquivo dele e
+copie forma com `copy.deepcopy` do elemento XML, em vez de redesenhar. Fluxo de gravação:
+
+1. Confira o arquivo de bloqueio `~$<nome>`, a data de modificação e o tamanho. Se o arquivo está
+   aberto ou mudou, vale a seção 10.5 (versão nova, ou peça para salvar e fechar).
+2. Faça backup em `Versões anteriores`, com o sufixo "(antes de ...)" descrevendo a mudança.
+3. Renderize via COM para conferir o resultado.
+4. Compare o texto de todos os slides com a versão anterior. Só pode ter mudado o que se pretendia.
+5. Com o arquivo fechado e sem mudança externa, grave por cima, sem criar versão nova.
+
+Itálico de termo em inglês e negrito de rótulo se aplicam por regex sobre as execuções de texto, e não
+à mão.
+
+### 10.7 Excel via COM: formato, comentário e processo
+
+- Use `NumberFormatLocal` para formato em pt-BR. `NumberFormat` espera o padrão em inglês.
+- `TextFrame2` não funciona em comentário. Estime a altura da caixa pelo número de caracteres.
+- **Nunca encerre processo do Excel**: pode ser o arquivo aberto do usuário. Crie a sua própria
+  instância com `DispatchEx`.
+- A tabela de dados só recalcula com o cálculo em **automático**. Volte o modo ao final.
+- Inserir ou apagar linha só via COM. `openpyxl` perde tabela de dados, lista suspensa e referência
+  (conferências em `acta-modelagem-economico-financeira:revisao-de-modelo`).
+
+### 10.8 Conferência visual e numérica antes de entregar
+
+A renderização via COM para PNG ou PDF é a conferência visual obrigatória do deck e da planilha. A
+conferência numérica texto × tabela é feita por script, não a olho.
+

@@ -248,6 +248,14 @@ na frente do comprador.
 6. O caixa mínimo adotado (CG-01) e a classificação do IRPJ/CSLL a recolher e do diferido
    (RC-04), com o saldo em atraso separado do float corrente.
 
+## Regras de perímetro e data-base
+
+Perímetro consolidado com eliminação intragrupo por nota fiscal. Em data-base sem balancete, o
+acumulado até ela é o do mês seguinte menos o balancete do próprio mês. Crédito que não vem do
+encerramento vai para uma linha única reclassificada. Adiantamento a fornecedor sem baixa é
+compensado na data-base. Tributo corrente fica limitado a um mês, e o excedente vai para a dívida
+líquida. Detalhe: [references/perimetro-e-data-base.md](references/perimetro-e-data-base.md).
+
 ## Matriz de decisões
 
 Base do capital investido, base do NOPAT histórico e arrendamentos (CPC 06 R2):

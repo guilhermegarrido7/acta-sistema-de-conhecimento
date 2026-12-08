@@ -31,5 +31,8 @@
 2. **Fonte é obrigatória.** Sem fonte rastreável, registre "sem fonte; validar com a Companhia" e
    abra uma pendência.
 3. **Mudou de ideia? Novo registro**, com `Substitui: DM-{{NN}}`. O anterior fica como está.
-4. **A escolha não volta para a skill.** Ela vira exemplo anonimizado na matriz só quando o sócio
+4. **Toda decisão entra no índice corrido** do `CHECKPOINT.md`, com o número, a pergunta e a escolha
+   numa linha. A numeração é sequencial e não se reaproveita. É o que permite retomar o mandato depois
+   de o contexto estourar.
+5. **A escolha não volta para a skill.** Ela vira exemplo anonimizado na matriz só quando o sócio
    responsável valida que vale para outro cliente (ver `APRENDIZADOS.md` e seção 9 da skill).

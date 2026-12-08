@@ -80,6 +80,7 @@ Três regras de manutenção:
 | Caso | Perfil |
 |---|---|
 | [`casos/caso-a.md`](casos/caso-a.md) | Rede regional de mídia exterior digital, mid-market, venda a comprador estratégico |
+| [`casos/caso-b.md`](casos/caso-b.md) | Prestadora de alimentação corporativa sob contrato, mid-market, passivo herdado |
 
 ## Convencoes
 

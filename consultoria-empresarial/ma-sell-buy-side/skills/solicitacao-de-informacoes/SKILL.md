@@ -175,6 +175,11 @@ Faltando 1, 2 ou 6, o valuation não é defensável e a lacuna precisa ser fecha
 ou 5, ele é possível **com limitação declarada**, e a declaração vai no deck, não numa nota de pé
 de página que ninguém lê.
 
+## Primeira carta de campo
+
+Os oito itens de partida e os documentos extras para cliente que é poder público estão em
+[references/primeira-carta-de-campo.md](references/primeira-carta-de-campo.md).
+
 ## Erro a evitar
 
 **Pedir o que não se vai usar.** Uma carta longa demais recebe resposta parcial e atrasa o que

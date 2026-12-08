@@ -1,6 +1,6 @@
 ---
 name: relatorio-de-valuation
-description: Estruturar e produzir o relatório de valuation em PowerPoint no template ACTA, com quatro capítulos e apêndice, títulos por tópico com linha de mensagem, mapa modelo-slides e manifesto de release. Acionar ao montar ou revisar o deck de valuation, ao definir a storyline, ao conciliar números do deck com o modelo, ou ao rodar o checklist antes de entregar.
+description: Estruturar e produzir o relatório de valuation em PowerPoint no template ACTA, com quatro capítulos e apêndice, títulos por tópico, linha de mensagem só nos dois primeiros capítulos, mapa modelo-slides e manifesto de release. Acionar ao montar ou revisar o deck de valuation, ao conciliar números do deck com o modelo, ou ao rodar o checklist antes de entregar.
 ---
 
 # Relatório de valuation: a arquitetura do documento e o release
@@ -18,8 +18,8 @@ integralmente é o objetivo; desviar da estrutura sem motivo é o erro mais comu
 
 É o documento que **converte o modelo em argumento**. Cada capítulo tem um trabalho: situar o leitor
 (sumário), justificar por que a empresa cria valor (companhia e drivers), expor as premissas de forma
-auditável (premissas), mostrar o número com a faixa em volta dele (resultados) e guardar o material
-técnico rastreável (apêndice). Não é um dump de planilha em slide: toda tabela e todo gráfico está
+auditável (premissas), mostrar o número por cenário (resultados) e guardar o material técnico
+rastreável (apêndice). Não é um dump de planilha em slide: toda tabela e todo gráfico está
 ali para sustentar a linha de mensagem do slide.
 
 ## Identidade visual e template
@@ -40,16 +40,17 @@ Quatro capítulos de conteúdo e um apêndice padrão. Detalhe slide a slide em
 | Bloco | Conteúdo | Obrigatório |
 |---|---|---|
 | Abertura | Capa, Aviso legal, Sumário do valuation | Sim |
-| I. Sumário executivo | Um slide-síntese: metodologia, faixa e ponto central | Sim |
-| II. A Companhia e drivers de valor | Companhia e mercado, DRE histórica, normalização de EBITDA, capital investido, ROIC e duração da vantagem | Sim |
+| I. Sumário executivo | Quatro tópicos e um painel com metodologia, EV por cenário e considerações | Sim |
+| II. A Companhia e drivers de valor | Companhia e mercado, DRE histórica com período parcial, normalização de EBITDA. ROIC e capital investido só quando sustentam a tese | Sim |
 | III. Premissas e observações | Metodologia, premissas macro, drivers da projeção, WACC, dívida e capital de giro | Sim |
-| IV. Resultados | DRE projetada, capital investido, FCFF, Sumário do valuation | Sim |
-| V. Apêndice | Sensibilidade WACC × g, ponte EV–equity com a data, decisões de custo de capital com fontes, premissas e fontes, cálculo por método, glossário | Cada item, quando existir no modelo |
+| IV. Resultados | DRE projetada, FCFF, painel por cenário (cópia do Sumário executivo), ponte de EV para equity value, Considerações finais | Sim |
+| V. Apêndice | Pendências, sensibilidade WACC × g, WACC em dois slides, mapa da metodologia, métricas, solvência e glossário | Cada item, quando existir no modelo |
 | Fechamento | Slide de encerramento da casa | Sim |
 
 Adapte a quantidade de slides por capítulo ao mandato; a ordem e a função de cada capítulo não
 mudam. Omita o que não se aplica (marco regulatório, receita de terceiro), nunca Aviso legal, Sumário
-do valuation, Sumário executivo e o Sumário do valuation dos resultados.
+do valuation, Sumário executivo e Considerações finais. O slide de Resultados com o painel por cenário
+é cópia idêntica do Sumário executivo, conferida antes da entrega.
 
 ## Títulos: tópico padronizado e linha de mensagem
 
@@ -65,8 +66,13 @@ padrão por capítulo está em `references/arquitetura-do-relatorio.md`.
 
 **A conclusão vai na linha de mensagem**, logo abaixo da régua do título ou no primeiro bullet do
 corpo: uma frase, com número e fonte, sem adjetivo. Exemplo de forma: "WACC de X% em reais nominais,
-com Ke pelo CAPM e Kd sintético; fontes na nota". O leitor que só lesse as linhas de mensagem sairia
-com o argumento completo.
+com Ke pelo CAPM e Kd sintético, fontes na nota".
+
+**A linha de mensagem só entra em dois blocos:** Sumário executivo e A Companhia e drivers de valor.
+Premissas, Resultados e Apêndice ficam sem mensagem. Slides de comparáveis, passivos fiscais e
+acordos trabalhistas também ficam sem mensagem. A causa econômica de cada premissa vai no corpo, na
+ordem fato, mecanismo, premissa e efeito no valor
+(`benchmark-parecer-economico.md` da `acta-way:redacao-acta`, B3 e B4).
 
 Esta regra vale para o relatório de valuation. `teaser` e `information-memorandum`, do plugin de M&A,
 são material de venda e mantêm título-asserção.
@@ -84,14 +90,23 @@ são material de venda e mantêm título-asserção.
   dado estimado). Omitir para parecer mais robusto é o que a diligência do comprador expõe primeiro.
 - **Caixa de metodologia** antes de todo resultado (valor terminal, WACC): título em Rawline SemiBold
   na cor primária e 2 a 4 frases sobre o método.
-- **Faixa de ±% fixo** só rotulada como convenção, com a sensibilidade WACC × g no apêndice
-  (`triangulacao-e-faixa`, TF-03).
+- **Cenários de receita no lugar da faixa de ±%.** O deck mostra o *Enterprise Value* por cenário.
+  A faixa de ±% fixo, quando usada, é rotulada como convenção, com a sensibilidade WACC × g no
+  apêndice (`triangulacao-e-faixa`, TF-03).
+- **Método único permitido.** DCF por perpetuidade, sem triangulação, desde que o slide de metodologia
+  justifique a escolha (RV-03).
+- **Figura e tabela numeradas** ("Figura 4.", "Tabela 1."), com título de duas linhas (tema e unidade)
+  e a fonte logo abaixo.
 - **Cenário no subtítulo** de todo slide que depende dele. O cenário base fica no corpo do relatório;
   os demais cenários ficam em slide seguinte, com o mesmo subtítulo.
 
 ## Tom e voz
 
-Terceira pessoa institucional ("Este relatório foi elaborado...", nunca "nós elaboramos"). Denso e
+Terceira pessoa institucional ("Este relatório foi elaborado...", nunca "nós elaboramos"). Regras de
+redação da casa para deck e relatório: `acta-way:redacao-acta`, seção 9 (sem ponto e vírgula, termo em
+inglês em itálico, "ponte de EV para equity value", sem marcador de pendência). Padrão de parecer
+(termo definido no primeiro uso, parágrafo de uma ideia, aritmética visível, escolha justificada):
+`benchmark-parecer-economico.md` da `redacao-acta`. Denso e
 factual: casas decimais consistentes, nunca arredondamento que esconda o driver. Nenhum adjetivo sem
 número que o sustente. Resultado ruim ou dado atípico é dito explicitamente, na mesma régua de
 honestidade que `qualidade-de-resultados` aplica ao EBITDA normalizado.
@@ -122,16 +137,17 @@ travado, instância do Office do usuário, retry de RPC).
 
 ## Checklist antes de entregar
 
-1. Todo slide de conteúdo tem título por tópico no padrão de duas linhas e linha de mensagem com
-   número e fonte.
+1. Todo slide de conteúdo tem título por tópico no padrão de duas linhas. Linha de mensagem com número
+   e fonte só no Sumário executivo e em A Companhia e drivers de valor.
 2. Todo número que aparece em mais de um slide (WACC, faixa, múltiplo, dívida líquida) é idêntico em
    todos os lugares e bate com a célula do modelo (manifesto, conciliação).
-3. Toda tabela e gráfico tem fonte; nenhuma fonte é a ACTA; nenhuma é "fontes diversas".
+3. Toda tabela e gráfico tem fonte, nenhuma fonte é a ACTA e nenhuma é "fontes diversas".
 4. Toda limitação relevante tem disclaimer no slide.
 5. Paleta e tipografia do tema; nenhuma forma arredondada nova (o `roundRect` do layout de sumário é
    herança do template, não padrão).
 6. Os divisores de capítulo batem com o Sumário do valuation.
-7. Apêndice com sensibilidade WACC × g, ponte com a data e as decisões de custo de capital com fonte.
+7. Apêndice na ordem da arquitetura, com Pendências primeiro, sensibilidade WACC × g, WACC com fonte e
+   a data da ponte de EV para equity value.
 8. Manifesto de release sem pendência de gate.
 9. Nenhuma nota com numeração duplicada ("Nota (1): Nota:") e "n.a." onde o dado não existe, nunca "0".
 10. Todo número colado bate com o modelo recalculado, inclusive os que o mapa não cobre (sumário,
@@ -145,10 +161,16 @@ travado, instância do Office do usuário, retry de RPC).
 13. Diff de texto de todos os slides: só mudou o que se pretendia, e as edições do usuário foram
     preservadas. Mantenha o nome do arquivo e a versão quando o usuário pedir, e não crie versão nova
     por conta própria.
+14. Conferência numérica por script entre texto, tabela e infográfico: mesmo valor, mesma grafia,
+    percentual do texto saído da mesma célula da tabela, conclusão não mais forte que o corpo. Os
+    contraexemplos estão no `benchmark-parecer-economico.md`.
+15. Slide de Resultados com o painel por cenário idêntico ao Sumário executivo.
+16. Revisão de figura: título sem erro de digitação, legenda com o nome do evento, infográfico com os
+    números do texto.
 
 ## Matriz de decisões
 
-Estrutura de capítulos (RV-01) e tipo de título (RV-02):
+Estrutura de capítulos (RV-01), tipo de título (RV-02) e método único (RV-03):
 [references/matriz-de-decisoes.md](references/matriz-de-decisoes.md).
 
 ## O que entregar

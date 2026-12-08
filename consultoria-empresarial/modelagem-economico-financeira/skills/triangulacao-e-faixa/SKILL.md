@@ -254,6 +254,14 @@ isso que define a lista de abordagem.
 7. A separação standalone / com melhorias / com sinergias, e o que vai ao vendedor.
 8. O registro no checkpoint de cada decisão da matriz, com o ID do bloco.
 
+## Método único e ponte do caso B
+
+DCF por perpetuidade como método único é permitido, com justificativa e cenários de receita no lugar
+da faixa de ±%. Na ponte de EV para equity value, a dívida ativa entra pelo líquido de encargos com
+chave de cenário, os ativos não operacionais pelo saldo contábil e os acordos trabalhistas ficam fora
+até haver o razão do período. Detalhe:
+[references/metodo-unico-e-ponte-do-caso-b.md](references/metodo-unico-e-ponte-do-caso-b.md).
+
 ## Matriz de decisões
 
 Data da ponte, itens não operacionais, construção da faixa e standalone vs. sinergias:

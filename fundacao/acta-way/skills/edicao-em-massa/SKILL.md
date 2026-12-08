@@ -87,7 +87,9 @@ ocorrências fecha com o previsto.
 
 ## O roteiro
 
-1. **Liste os arquivos que serão tocados** e mostre a lista antes de executar. Edição em massa é
+1. **Liste os arquivos que serão tocados** e mostre a lista antes de executar. Se o usuário edita o
+   arquivo em paralelo, confira o bloqueio `~$` e a data de modificação antes de gravar
+   (`ambiente-tecnico`, seção 10.5). Edição em massa é
    difícil de reverter; a regra R8 (perguntar em vez de presumir) vale aqui com força.
 2. **Conte as ocorrências esperadas**, por arquivo e no total.
 3. **Rode numa cópia primeiro** quando a operação for sobre pasta de cliente. Ela é somente leitura

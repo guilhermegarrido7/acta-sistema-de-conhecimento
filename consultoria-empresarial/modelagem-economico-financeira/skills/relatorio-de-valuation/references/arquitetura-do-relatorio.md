@@ -14,41 +14,45 @@ divisores, capa, sumário e fechamento.
 2. **Aviso legal** (`ACTA - Conteúdo`): três blocos fixos, nesta ordem: *Natureza e finalidade do
    documento*, *Base de informações* (a ACTA não assume responsabilidade independente pela
    verificação das informações recebidas), *Limitações da valoração* (o valor reflete condições e
-   informações disponíveis na data). Fecha com o contato do sócio responsável.
+   informações disponíveis na data). Fecha com o contato do sócio responsável. Cinco elementos
+   obrigatórios (B1): quem é a Companhia, quem contratou, a origem dos dados, a limitação "não
+   incluiu a verificação independente dos dados fornecidos" e a declaração de isenção.
 3. **Sumário do valuation** (`1_Custom Layout`): uma linha por capítulo com uma frase do que ele
-   entrega. É o único slide que descreve a estrutura em vez de argumentar um número.
+   demonstra (B2). É o único slide que descreve a estrutura em vez de argumentar um número.
 
 ## I. Sumário executivo
 
-Um slide-síntese: linha de mensagem com a conclusão central, caixa lateral com a metodologia (DCF em
-dois estágios, múltiplo de saída como referência), e barra de conclusão com a faixa de valor, o
-ponto central e, quando houver, o equity value com a data da dívida líquida.
+Com linha de mensagem. Dois componentes:
+
+1. **Quatro tópicos:** Contexto, Método, Receita e cenários, Do *Enterprise Value* ao *equity value*.
+2. **Painel em três colunas:** Metodologia, barras de EV por cenário com o *equity value*, e
+   Considerações. O cenário base vai com borda tracejada.
 
 ## II. A Companhia e drivers de valor
 
-Sequência recomendada, com os tópicos padrão:
+Com linha de mensagem. Sequência recomendada, com os tópicos padrão:
 
 | Tópico padrão | Conteúdo | Skill de origem |
 |---|---|---|
 | A Companhia | Perfil, base operacional, linha do tempo | — |
 | Informações gerais sobre o mercado | Tamanho, crescimento e fontes setoriais | `projecao-de-mercado-e-equity-story` |
 | Desempenho operacional | Indicadores operacionais históricos | — |
-| Demonstrativo de Resultado do Exercício | DRE histórica | `reorganizacao-contabil` |
-| Normalização de EBITDA | Contábil, ajustes por família, normalizado | `qualidade-de-resultados` |
-| Capital investido operacional | Ótica operacional | `reorganizacao-contabil` |
-| Fundos investidos | Ótica de financiamento | `reorganizacao-contabil` |
-| Conciliação do capital investido | Identidade entre as duas óticas | `fundamentos-koller` |
-| ROIC e crescimento | Framework: matriz ROIC × crescimento | `fundamentos-koller` |
-| Duração da vantagem competitiva | CAP e fontes de vantagem | `diagnostico-de-roic` |
-| Análise histórica de ROIC | ROIC, WACC, spread; margem × giro quando sustenta a tese | `diagnostico-de-roic` |
+| Demonstrativo de Resultado do Exercício | DRE histórica conforme contabilizada, com as linhas de ajuste até o EBITDA ajustado quando há período parcial | `reorganizacao-contabil` |
+| Normalização de EBITDA | Tabela "Do EBITDA contábil ao EBITDA ajustado", ajuste por ajuste (original × ajustado), e bloco "Análises e perspectivas". Normalização simples, como a do CMV de período parcial, fica no mesmo slide | `qualidade-de-resultados` |
+| ROIC e duração da vantagem | Só quando a análise é aprofundada e sustenta a tese | `diagnostico-de-roic` |
+
+**Slides retirados por não sustentarem a tese:** capital investido operacional, fundos investidos e
+conciliação do capital investido. ROIC projetado e vantagens competitivas sem análise aprofundada
+também saem. Quando o ROIC entra com capital que exclui imóvel de terceiros e passivos fiscais, o slide
+diz que o ROIC alto não prova vantagem (`diagnostico-de-roic`).
 
 Benchmarking contra comparáveis entra quando há amostra, com a fonte de cada um e painel de leitura
 ("por que o alvo está acima, abaixo ou na média"), nunca só o gráfico.
 
 ## III. Premissas e observações
 
-Um slide por bloco de premissa, sempre "o que se projeta + a lógica ou fórmula + a tabela ou fonte
-que sustenta":
+Sem linha de mensagem. Um slide por bloco de premissa, sempre "o que se projeta + a lógica ou fórmula
++ a tabela ou fonte que sustenta", na ordem fato, mecanismo, premissa e efeito no valor (B3):
 
 | Tópico padrão | Conteúdo | Skill de origem |
 |---|---|---|
@@ -66,32 +70,41 @@ que sustenta":
 
 ## IV. Resultados
 
-Sequência fixa:
+Sem linha de mensagem. Sequência fixa:
 
-1. **Demonstrativo de Resultado do Exercício**: histórico + projetado.
-2. **Capital investido operacional e fundos investidos**, com a reconciliação.
-3. **Fluxo de caixa livre**: FCFF, valor terminal e valor presente.
-4. **Sumário do valuation**: cenário × método, faixa, football field e nota sobre a origem da faixa
-   (`triangulacao-e-faixa`).
+1. **Demonstrativo de Resultado do Exercício:** histórico + projetado.
+2. **Fluxo de caixa livre:** FCFF, valor terminal e valor presente.
+3. **Painel por cenário:** cópia idêntica do Sumário executivo, conferida antes da entrega. Substitui
+   o *football field*.
+4. **Ponte de EV para equity value, em dois slides:** (a) componentes, com a coluna "Critério", e
+   (b) acordos trabalhistas, com a lista da Companhia × a razão × o saldo líquido. Os slides de
+   comparáveis, passivos fiscais e acordos trabalhistas ficam sem mensagem.
+5. **Considerações finais:** último slide de Resultados, só texto. Valor, ponte de EV para equity
+   value, qualidade do resultado, estruturas de transação com base legal e recomendação. Rodapé com a
+   ressalva jurídica. Cada conclusão com o seu número, na ordem dos capítulos (T13).
 
 ## V. Apêndice
 
-Cada item é obrigatório quando existe no modelo:
+Sem linha de mensagem. Cada item é obrigatório quando existe no modelo, **nesta ordem**:
 
 | Tópico padrão | Conteúdo | Decisão de origem |
 |---|---|---|
-| Sensibilidade WACC × g | Grade com o ponto central destacado | TF-03 |
-| Ponte EV para equity value | Itens, valores, **data** e fonte; itens fora da ponte com motivo | TF-01, TF-02 |
-| Custo de capital: decisões e fontes | Rota, Rf, ERP, porte, DLOM, Kd, estrutura | CC-01 a CC-08 |
-| Múltiplos implícitos | EV ÷ EBITDA por método, com a base do EBITDA | QR-01, VT-01 |
+| Pendências | O que falta da Companhia, para a versão final não ter marcador de pendência | — |
+| Sensibilidade WACC × g | Grade com o ponto central destacado, e a explicação de que os efeitos interagem (B6) | TF-03 |
+| Custo de capital: decisões e fontes | Em dois slides: rota, Rf, ERP, porte, DLOM, Kd, estrutura | CC-01 a CC-08 |
 | Mapa da metodologia | Do histórico à faixa de valor | — |
 | Principais métricas e fórmulas | Definições usadas no deck | — |
-| Cálculo do valor por método | Perpetuidade e múltiplo, com fatores de desconto | VT-02, FK-01 |
+| Solvência | Passivo fiscal ÷ EBITDA e liquidez, como lastro da premissa de crescimento | `saude-de-credito` |
 | Glossário | Siglas e termos | — |
+
+Múltiplos implícitos e cálculo do valor por método entram quando há mais de um método
+(VT-01, VT-02, FK-01).
 
 Slide técnico que pertence a outro capítulo (por exemplo, o WACC) não migra para o apêndice com o
 título do capítulo de origem. Ou fica no capítulo III, ou entra no apêndice com o título do apêndice.
 
 ## Fechamento
 
-`ACTA - Fechamento`, sem conteúdo analítico.
+`ACTA - Fechamento`, sem conteúdo analítico. Quando o mandato pede, uma ficha técnica antes dele (título,
+tipo de relatório, cliente, código do projeto, data da versão final, tema, palavras-chave e equipe
+responsável), sem expor dado pessoal além do necessário (B10).

@@ -243,7 +243,7 @@ frequentemente esconde erro de base. **Antes de levar o número ao deck, elimine
    econômico necessário para operar. Teste: qual seria o ROIC com o imobilizado a valor de
    reposição? Se cair muito, o ROIC alto é artefato contábil e precisa de nota.
 2. **Ativo operacional fora da empresa.** Imóvel, frota ou equipamento na pessoa física do sócio ou
-   em outra empresa do grupo. O capital investido está incompleto.
+   em outra empresa do grupo, ou passivo fiscal fora do capital. ROIC alto não prova vantagem: diga.
 3. **Caixa inteiro no capital investido, ou nenhum.** Se nenhum caixa foi incluído, o denominador
    está subestimado.
 4. **Add-back agressivo no numerador.** O NOPAT carrega um EBITDA normalizado que não se sustenta.

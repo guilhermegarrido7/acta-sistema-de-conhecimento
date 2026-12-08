@@ -130,3 +130,12 @@ Descontar o fluxo parcial a meio ano é o erro oposto. O fluxo do período parci
 pela mesma sazonalidade que projetou o ano corrente (`projecao-e-cenarios`, PC-03), e não a fração
 linear do fluxo anual: se o último trimestre concentra mais de um quarto da receita, um quarto do
 fluxo subavalia o EV.
+
+## RONIC = WACC quando o retorno do setor fica abaixo do custo de capital
+
+Quando o ROIC médio do setor, medido em dado de mercado, fica abaixo do WACC, o setor não sustenta
+retorno acima do custo de capital. Nesse caso adote **RONIC = WACC** no terminal. O texto do slide
+explica que, com RONIC igual ao WACC, o crescimento `g` passa a ter efeito quase nulo sobre o valor
+terminal, porque o capital novo rende só o seu custo. O `g` continua sendo o IPCA de longo prazo, e a
+sensibilidade WACC × g deixa de mostrar o `g` como alavanca principal. Ver a distinção RONIC ≠ ROIC
+médio na seção do SKILL.

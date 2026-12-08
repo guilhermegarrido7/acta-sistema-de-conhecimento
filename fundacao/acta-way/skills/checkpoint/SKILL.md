@@ -74,6 +74,10 @@ Só quatro gatilhos escrevem checkpoint:
 Fora deles não grave, nem a cada etapa, entregável ou decisão: acumule na conversa, consolide no
 gatilho. **Sempre:** apresente o que vai entrar, **espere a validação**, só então grave.
 
+**Índice corrido de decisões.** O `CHECKPOINT.md` mantém um índice numerado e sequencial das decisões
+(DM-01, DM-02...), uma linha por decisão, sem renumerar. Num mandato longo o contexto estoura várias
+vezes, e esse índice é o que permite retomar: ao abrir a sessão, leia-o antes de qualquer outra coisa.
+
 Detalhe: `references/abrir-e-gravar.md` — carregue quando quiser o texto integral das seções 3 a 5.
 
 ---

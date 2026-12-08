@@ -28,8 +28,8 @@ PY="~~interpretador python"
 
 O detalhamento (interpretador, encoding, arquivos travados, cache do OneDrive e SharePoint, leitura
 de planilha e de PDF, render para conferência visual, PowerPoint via COM, dependências ausentes,
-acentos em PowerShell, COM do Excel em bloco, slide oculto no PDF, gráfico empilhado e edição
-concorrente) está em [`references/ambiente-windows.md`](references/ambiente-windows.md).
+acentos em PowerShell, COM do Excel em bloco, slide oculto no PDF, gráfico empilhado, edição
+concorrente, deck editado pelo usuário e COM do Excel em formato, comentário e processo) está em [`references/ambiente-windows.md`](references/ambiente-windows.md).
 
 ## Regra que atravessa tudo
 

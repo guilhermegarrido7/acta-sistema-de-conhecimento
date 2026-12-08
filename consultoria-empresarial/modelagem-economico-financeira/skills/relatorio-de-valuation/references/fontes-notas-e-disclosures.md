@@ -8,6 +8,8 @@
 - **A ACTA não é fonte.** O que a ACTA calculou tem como fonte o dado primário que alimentou o
   cálculo (Companhia, órgão, autor). "Fonte: ACTA" e "Fonte: premissas deste relatório" são resíduos
   que o manifesto aponta.
+- **A fonte é "Companhia"** ou a fonte primária de mercado. Nunca data room, nome de arquivo ou modelo.
+- **Fonte web em nota de rodapé** com URL e "Acesso em dd/mm/aaaa".
 - "Fontes diversas" não passa. Cada número de terceiro tem a sua fonte.
 - Hierarquia de confiabilidade: fato relevante > demonstração auditada > research > imprensa >
   agregador (mesma régua de `transacoes-precedentes`, plugin de M&A).
@@ -26,7 +28,10 @@
 | Amostra pequena de comparáveis | Tamanho da amostra e critério de seleção |
 | Comparável de escala ou mercado diferente | A diferença e o efeito esperado |
 | Dado estimado, não auditado | Que é estimativa e de quem |
-| Faixa de ±% fixo | Que é convenção de apresentação; a sensibilidade WACC × g está no apêndice |
+| Faixa de ±% fixo | Que é convenção de apresentação, e a sensibilidade WACC × g está no apêndice |
+| Período do dado diferente do período do balancete | "Disclaimer:" com o efeito quantificado (R13) |
+| Indicadores de natureza diferente lado a lado | A diferença de natureza (margem operacional × margem EBITDA) |
+| Método único de valuation | A justificativa no slide de metodologia (RV-03) |
 | Múltiplo de transação usado como referência | Que embute prêmio de controle e sinergia |
 | Dado de documento antigo | A data do documento e a recomendação de validar com a Companhia |
 

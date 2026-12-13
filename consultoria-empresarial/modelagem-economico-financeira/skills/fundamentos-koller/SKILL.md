@@ -14,6 +14,8 @@ As skills de etapa (`reorganizacao-contabil`, `diagnostico-de-roic`, `custo-de-c
 ordem*. Esta diz *por que a conta é essa*. Quando houver conflito aparente, o método da etapa manda: ele
 já traduziu Koller para a realidade de mid-market fechado brasileiro.
 
+**Onde o modelo é construído:** a modelagem é feita junto com o analista, de preferência no Claude no Excel. Se a conversa começou fora do Excel e é de modelagem, recomende isso uma vez, na primeira resposta (ver `claude-no-excel.md` na raiz do plugin).
+
 Este documento é o ponto de entrada para análises de valuation no framework Koller (McKinsey). Para tópicos avançados, carregue o arquivo de referência apropriado conforme indicado em cada seção.
 
 ---

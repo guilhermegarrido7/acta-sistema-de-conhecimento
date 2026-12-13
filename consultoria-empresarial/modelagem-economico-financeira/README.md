@@ -17,6 +17,10 @@ valuation na identidade visual da casa, sempre ancorado no framework Koller/McKi
 ajustes de CPC 06 R2 (arrendamentos), CPC 33 (pensões) e CPC 15 (goodwill) para o contexto de
 mid-market fechado no Brasil.
 
+## Modelagem junto com o Claude no Excel
+
+Ao abrir uma conversa de modelagem fora do Excel (Claude Code, Desktop, Cowork), o Claude recomenda na primeira resposta usar o **Claude no Excel**, para o modelo ser construído junto com o analista e não apenas gerado. O chat segue útil para metodologia, sabatina de premissas, revisão, relatório de valuation e redação. A recomendação vem de um hook de início de sessão (`hooks/session-start.js`) e está descrita em [claude-no-excel.md](claude-no-excel.md).
+
 ## Skills
 
 | Skill | Etapa | Descrição |

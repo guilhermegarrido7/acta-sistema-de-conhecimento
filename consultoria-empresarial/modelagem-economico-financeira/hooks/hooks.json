@@ -1,0 +1,16 @@
+{
+  "description": "No inicio de uma conversa de modelagem financeira, recomenda trabalhar com o Claude no Excel em vez de pedir o modelo pronto ao Claude Code, Desktop ou Cowork",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/session-start.js\""
+          }
+        ]
+      }
+    ]
+  }
+}

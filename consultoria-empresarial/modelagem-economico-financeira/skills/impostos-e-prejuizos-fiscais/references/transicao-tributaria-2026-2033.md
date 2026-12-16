@@ -1,7 +1,9 @@
 # Transição tributária 2026–2033: reforma do consumo e tributação de dividendos
 
-**Posição em 17/11/2026.** Fontes acessadas em 26/10/2026, com a revisão de 17/11/2026 marcada
-**[atualizado em 17/11/2026]** em cada ponto que mudou (seção 1.1, seção 2.1, seção 6 e seção 7).
+**Posição em 16/12/2026.** Fontes acessadas em 26/10/2026, com as revisões de 17/11/2026 e de
+16/12/2026 marcadas **[atualizado em 17/11/2026]** e **[atualizado em 16/12/2026]** em cada ponto que
+mudou (seção 1.1, seção 2.1, seção 6 e seção 7). A revisão de 16/12/2026 trata da alíquota de referência
+da CBS fixada pelo Senado, da MP 1.399/2026 e das ações no STF contra o calendário de 2027.
 Material de apoio das skills `impostos-e-prejuizos-fiscais` e `reforma-tributaria`. Direciona a
 modelagem no valuation e no orçamento; não substitui parecer da assessoria tributária do cliente ou
 do mandato.
@@ -58,7 +60,7 @@ Três pontos que pesam na modelagem e na diligência:
   Cronograma por espécie e teste do documento: plugin de revenue assurance, skill `faturamento-e-nf`,
   §2.
 
-### 1.1 Alíquota de referência: o que está fixado em out/2026
+### 1.1 Alíquota de referência: o que está fixado em dez/2026
 
 **Rito.** Resolução do Senado fixa a alíquota de referência da CBS para 2027 a 2033 e as do IBS
 para 2029 a 2033, com base em cálculo do TCU sobre proposta do Poder Executivo (CBS) e do Comitê
@@ -70,21 +72,25 @@ valem provisoriamente as alíquotas calculadas pelo TCU (art. 349, § 2º). A fi
 à noventena do art. 150, III, "c", da Constituição (ADCT, art. 130, § 1º), e o valor é arredondado
 ao décimo de ponto percentual mais próximo (LC 214/2025, art. 349, § 14).
 
-**Estado em 17/11/2026 [atualizado em 17/11/2026].** A alíquota de referência da CBS de 2027 foi
-**calculada, mas ainda não foi fixada.** Em 28/10/2026, em sessão extraordinária, o Plenário do TCU
-aprovou o cálculo de **11,3468%, arredondado para 11,3%** (art. 349, § 14), e o redutor de compras
-públicas de **44,16%** (TC 006.529/2026-7). O resultado seguiu ao Senado, que fixa por resolução até
-15/12/2026. Se a fixação passar de 22/12/2026, valem as alíquotas calculadas pelo TCU até a fixação,
-e a resolução tardia vigora a partir do início do segundo mês seguinte, observada a anterioridade de
-exercício (art. 349, § 2º) (Senado Federal; Conjur, 12/11/2026; Barbieri Advogados, nov/2026). Antes
-disso, em 14/09/2026, a Receita Federal tinha enviado a proposta sem estimativa numérica (Conjur,
-15/10/2026). **Não localizei resolução do Senado até 17/11/2026.** Verifique antes de usar o número.
+**Estado em 16/12/2026 [atualizado em 16/12/2026].** A alíquota de referência da CBS de 2027 **foi
+fixada em 10,5%.** O Plenário do Senado aprovou o projeto de resolução (PRS 76/2026) em 09/12/2026, em
+votação simbólica, e a Resolução do Senado nº 61/2026, de 10/12/2026, foi publicada no DOU de 11/12/2026, com vigência na
+publicação (art. 3º). O art. 1º fixa a referência em 10,5% e o art. 2º fixa em **39,7%** o redutor de
+compras públicas, com as exceções do art. 472, parágrafo único, da LC 214. O Senado ficou 0,8 ponto
+percentual abaixo dos 11,3% (11,3468%) que o TCU calculou em 28/10/2026 (TC 006.529/2026-7), e o redutor
+ficou abaixo dos 44,16% do TCU. A notícia atribui a diferença a outro hiato de conformidade (12,5%, contra
+15,9% do TCU) e a outro ano-base (2024 no lugar de 2023); a relatoria foi do senador Eduardo Braga, e a
+definição foi acordada com o governo. A notícia também estima alíquota média efetiva de 7,1% para a cesta
+de consumo das famílias, com cesta básica nacional a alíquota zero. O texto da resolução tem três artigos
+e só trata de 2027: não fixa IBS nem anos seguintes, e o Senado deve fixar a referência ano a ano até 2033
+(texto da Câmara dos Deputados; Agência Senado, 09/12/2026; Contábeis, 10/12/2026).
 
 **Da referência à CBS cobrada.** Sem lei específica da União, vale a alíquota de referência (art. 14,
 § 3º), reduzida em 0,1 ponto percentual em 2027 e 2028, exceto combustíveis do regime específico
-(art. 347). Com 11,3% de referência, a CBS na alíquota-padrão seria de **11,2%** em 2027 e 2028
-(leitura ACTA, a partir de Barbieri Advogados, nov/2026). Não há notícia de lei específica da União
-para 2027.
+(art. 347). Com 10,5% de referência, a CBS na alíquota-padrão é de **10,4%** em 2027 e 2028. A conta é
+leitura ACTA da lei e a imprensa a confirma (alíquota-padrão efetiva de 10,4%, com a redução de 0,1
+ponto atribuída ao IBS de teste), sem ato específico que a fixe (Contábeis, 10/12/2026). Não há notícia
+de lei específica da União para 2027.
 
 **Por que ficou acima das estimativas anteriores.** A alíquota é calculada para repor a receita
 média de PIS, Cofins, IPI e IOF-seguros de 2012 a 2021 em proporção do PIB (4,9861% do PIB), junto
@@ -96,10 +102,23 @@ TCU ressalvou que a alíquota de referência não é previsão da arrecadação 
 reforma sobre preços (Barbieri Advogados, nov/2026).
 
 **Imposto Seletivo.** A receita estimada do IS entra no cálculo e reduz a CBS (art. 353, II; MP
-1.399/2026, art. 16). O TCU calculou antes de a MP 1.399/2026, publicada em 04/11/2026, fixar as
-alíquotas do IS, com estimativa para elas. Se e como o Senado considerará as alíquotas fixadas é
-ponto a acompanhar até 15/12/2026, assim como a conversão da MP em lei (Barbieri Advogados, nov/2026;
-texto da MP não consultado).
+1.399/2026, art. 16). A MP 1.399/2026, publicada em 04/11/2026, fixa as alíquotas de 2027, com cobrança
+prevista a partir de 02/02/2027. A comissão mista foi instalada em 02/12/2026, com a senadora Eliziane
+Gama na presidência e o deputado Reginaldo Lopes na relatoria, e a votação na comissão era esperada
+para a semana seguinte (Rádio Senado, 02/12/2026). **Não localizei o resultado.** O prazo de conversão
+tem leituras divergentes: 31/12/2026, pela regra do art. 62, § 2º, da Constituição para MP que cria ou
+aumenta imposto (Atlas Público, 05/11/2026), e 12/02/2027, no fim dos primeiros 60 dias (CCM
+Advocacia). Sem conversão, as alíquotas do IS podem não valer em 2027. Não confirmei se o cálculo do
+Senado considerou as alíquotas do IS fixadas pela MP. Texto da MP não consultado.
+
+**STF e o calendário de 2027 [atualizado em 16/12/2026].** A ADI 8053, de CNA, CNC e CNT (ajuizada em
+25/11/2026), e a ADI 8071, da CNS (09/12/2026, noventena da CBS), pedem o adiamento do início da CBS e
+do IBS. O relator, ministro Dias Toffoli, **negou a liminar** em decisão monocrática, a ser referendada
+no plenário virtual a partir de 17/12/2026 (JOTA). A Receita Federal estimou em R$ 65,46 bilhões a perda
+da União em 2027 com um ano de adiamento, e o Comitê Gestor defendeu o calendário em nota técnica. Não
+confirmei a data da decisão nem o fundamento, porque o corpo da matéria não estava acessível. Enquanto o
+plenário não referendar, mantenha o calendário vigente como caso base e registre o risco (verificar
+estado).
 
 **Travas posteriores (a confirmar no texto).** Se a média da receita-base da União em 2027 e 2028
 exceder o teto de referência, a alíquota de referência da CBS é reduzida a partir de 2030, sem
@@ -110,12 +129,14 @@ com base na média de 2029 a 2033 (art. 369) (Barbieri Advogados, nov/2026).
 
 | Número | Quem e quando | Natureza |
 |---|---|---|
-| **11,3% (CBS de referência de 2027), 11,3468% antes do arredondamento** | TCU, 28/10/2026, TC 006.529/2026-7 | Cálculo aprovado pelo TCU. **Pendente da resolução do Senado** (prazo 15/12/2026) |
-| **44,16% (redutor de compras públicas de 2027)** | TCU, 28/10/2026 | Cálculo aprovado pelo TCU. Pendente do Senado |
-| **Cerca de 30% (11,3% mais 18,7%)** | Conta do articulista, Conjur, 12/11/2026 | Soma de comparação. **Não é alíquota fixada**, porque os 18,7% são parâmetro metodológico do IBS |
+| **10,5% (CBS de referência de 2027)** | Resolução do Senado nº 61/2026, art. 1º, DOU de 11/12/2026 | **Fixada pelo Senado e em vigor** |
+| 11,3% (CBS de referência de 2027), 11,3468% antes do arredondamento | TCU, 28/10/2026, TC 006.529/2026-7 | Cálculo do TCU, **superado** pela resolução do Senado |
+| **39,7% (redutor de compras públicas de 2027)** | Resolução do Senado nº 61/2026, art. 2º | **Fixado pelo Senado e em vigor**, com as exceções do art. 472, parágrafo único |
+| 44,16% (redutor de compras públicas de 2027) | TCU, 28/10/2026 | Cálculo do TCU, **superado** pela resolução do Senado |
+| **Cerca de 29% (10,5% mais 18,7%)** | Conta ACTA, a partir da resolução do Senado e da Resolução CGIBS nº 14/2026 | Soma de comparação. **Não é alíquota fixada**, porque os 18,7% são parâmetro metodológico do IBS. A conta anterior, de cerca de 30% (11,3% mais 18,7%, Conjur, 12/11/2026), ficou superada |
 | 27,91% (IBS + CBS), dos quais 18,70% de IBS | Resolução CGIBS nº 14, de 29/07/2026, que estimou a arrecadação do IBS de 2027. Parte da alíquota total de 26,50% (parcela do IBS de 17,70%) estimada pela Secretaria Extraordinária da Reforma Tributária e de nova alíquota total estimada de 27,91%, com fator de atualização de 1,0532, até a parcela do IBS de 18,70% | Parâmetro metodológico do ato, sem valor de alíquota aplicável (Legal 500, 2026; Conjur, 15/10/2026). Texto da resolução não consultado (a confirmar) |
-| 9,21% (CBS) | Diferença aritmética entre 27,91% e 18,70%, feita por analistas | Inferência; não consta como alíquota em ato oficial. **Superada** pelo cálculo do TCU de 28/10/2026 (11,3%) |
-| 8,8% a 9,3% (CBS de 2027) | Tributaristas ouvidos pelo Valor, 14/09/2026 | Estimativa de mercado. **Superada** pelo cálculo do TCU de 28/10/2026 |
+| 9,21% (CBS) | Diferença aritmética entre 27,91% e 18,70%, feita por analistas | Inferência; não consta como alíquota em ato oficial. **Superada** pela resolução do Senado (10,5%) |
+| 8,8% a 9,3% (CBS de 2027) | Tributaristas ouvidos pelo Valor, 14/09/2026 | Estimativa de mercado. **Superada** pela resolução do Senado (10,5%) |
 
 **Trava de 26,5%.** Na avaliação quinquenal, se a soma das alíquotas de referência estimadas
 superar 26,5%, o Executivo, ouvido o Comitê Gestor, envia projeto de lei complementar com medidas
@@ -224,10 +245,10 @@ split no modelo é hipótese da modelagem, apoiada na primeira etapa B2B, e o te
 3. O driver é o preço líquido de tributos. A receita bruta é consequência da carga de cada ano; o
    que move EBITDA, NOPAT e valor é a hipótese de repasse, o crédito sobre as compras e o capital de
    giro.
-4. **[atualizado em 17/11/2026]** Até a resolução do Senado, a CBS de 2027 entra pelo cálculo do TCU
-   (11,3% de referência e 11,2% cobrada em 2027 e 2028), com sensibilidade para a faixa de 8,8% a
-   11,3%, fonte e data (seção 1.1). O IBS de 2029 em diante entra em faixa, com fonte e data, nunca
-   como número oficial. Troque pelo número da resolução quando ela sair.
+4. **[atualizado em 16/12/2026]** A CBS de 2027 entra pela Resolução do Senado nº 61/2026 (10,5% de referência e 10,4%
+   cobrada em 2027 e 2028), com fonte e data (seção 1.1). Para 2028 em diante, use 10,5% como âncora e
+   sensibilidade de 0,8 ponto percentual para cima, a distância entre o TCU e o Senado (leitura ACTA).
+   O IBS de 2029 em diante entra em faixa, com fonte e data, nunca como número oficial.
 5. Tributo sobre a receita fica nas deduções e chega ao NOPAT pela margem. O imposto operacional do
    NOPAT continua sendo IRPJ e CSLL (passos 2 e 4 da skill).
 
@@ -466,8 +487,8 @@ prevê incorporar a pessoa jurídica que detém o prejuízo.
   habilitação.
 - 27,91% ou 9,21% tratados como alíquota oficial, ou a soma de cerca de 30% tratada como alíquota
   fixada.
-- **[atualizado em 17/11/2026]** CBS de 11,3% tratada como fixada sem a resolução do Senado, ou sem
-  conferir o marco de 22/12/2026 (a partir dele, valem as alíquotas calculadas pelo TCU até a fixação).
+- **[atualizado em 16/12/2026]** CBS de 11,3% (cálculo do TCU) ou redutor de 44,16% usados depois da
+  Resolução do Senado nº 61/2026, que fixou 10,5% e 39,7%.
 - Receita bruta como driver, com margem preservada sem hipótese explícita de repasse.
 - Saldo credor de ICMS no capital de giro pelo valor de face.
 - Nível de referência de capital de giro calculado sobre histórico que não reflete CBS plena nem
@@ -568,3 +589,21 @@ Revisão de 17/11/2026 (alíquota de referência da CBS de 2027):
     https://valor.globo.com/brasil/noticia/2026/10/28/tcu-define-alquota-de-referncia-da-cbs-em-113-pontos-percentuais.ghtml
 29. Planalto, LC 214/2025, texto compilado com as alterações da LC 227/2026, aberto e lido em
     17/11/2026: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
+
+Revisão de 16/12/2026 (CBS fixada pelo Senado, MP 1.399/2026 e STF):
+
+30. Câmara dos Deputados, Resolução do Senado nº 61/2026, texto da publicação original (DOU de 11/12/2026):
+    https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-publicacaooriginal-182479-pl.html
+31. Agência Senado, 09/12/2026, aprovação da alíquota da CBS de 2027 (só a chamada foi lida):
+    https://www12.senado.leg.br/noticias/senado-agora/2026/12/09/aliquota-da-cbs-para-2027-aprovada
+32. Contábeis, 10/12/2026, "CBS terá referência de 10,5% e alíquota-padrão de 10,4% em 2027":
+    https://www.contabeis.com.br/noticias/81673/cbs-tera-referencia-de-10-5-e-aliquota-padrao-de-10-4-em-2027/
+    Fonte secundária; traz PRS 76/2026, relator, hiato de conformidade e a alíquota efetiva de 7,1%.
+33. Rádio Senado, 02/12/2026, instalação da comissão mista da MP 1.399/2026:
+    https://www12.senado.leg.br/radio/1/noticia/2026/12/02/instalada-comissao-mista-que-vai-analisar-medida-provisoria-do-imposto-seletivo
+34. JOTA, dez/2026, Toffoli nega liminar para adiar a CBS e o IBS de 2027 (só a linha de apoio foi lida):
+    https://www.jota.info/coberturas-especiais/pulso-da-reforma/dias-toffoli-nega-liminar-para-adiar-cobranca-da-cbs-e-do-ibs-em-2027
+35. Split payment: Decreto 12.955/2026 e Resolução CGIBS nº 6/2026 (29/04/2026), Ato Conjunto
+    RFB/CGIBS nº 2/2026 (03/06/2026) e testes com prestadores de pagamento desde 15/10/2026. A
+    obrigatoriedade entre empresas tem datas divergentes entre as fontes (opcional em 2027 e
+    obrigatória em 2028, ou disponível no 2º semestre de 2027); não achei ato oficial que a fixe.

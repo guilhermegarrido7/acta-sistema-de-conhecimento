@@ -1,6 +1,6 @@
 # Do setor e da operação à alíquota
 
-**Posição em 17/11/2026.** Material de apoio da skill `reforma-tributaria`. Não substitui parecer da
+**Posição em 16/12/2026** (a parte do redutor de compras públicas), demais pontos conferidos em 17/11/2026. Material de apoio da skill `reforma-tributaria`. Não substitui parecer da
 assessoria tributária do cliente ou do mandato.
 
 Convenções:
@@ -61,7 +61,7 @@ Sociedade Anônima do Futebol, art. 292; missões diplomáticas, art. 297; dispo
   por NBS nos anexos de redução. Um enquadramento em redução de 30% ou de 60% leva a alíquota efetiva
   a 70% ou a 40% da padrão, e a diferença justifica a confirmação antes de fechar o modelo.
 - **Contrato com poder público.** A administração direta, as autarquias e as fundações têm redutor de
-  compras públicas (44,16% em 2027 pelo cálculo do TCU, pendente do Senado) e o produto da
+  compras públicas (39,7% em 2027, Resolução do Senado nº 61/2026) e o produto da
   arrecadação vai ao ente contratante (art. 349, III; art. 473). Ver o reequilíbrio dos contratos
   vigentes (arts. 373 a 376) na reference de transição, seção 1.5.
 - **Perguntas ao cliente:** NBS de cada serviço; percentual da receita com poder público; contrato

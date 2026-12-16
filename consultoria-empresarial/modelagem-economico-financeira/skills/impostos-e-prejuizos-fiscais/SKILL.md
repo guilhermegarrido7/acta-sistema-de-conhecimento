@@ -174,7 +174,7 @@ giro:
 ## Transição tributária 2026–2033
 
 Calendário, fontes, perguntas ao cliente e roteiro de diligência estão na reference
-`transicao-tributaria-2026-2033.md` (posição em 17/11/2026). Para classificar setor e operação,
+`transicao-tributaria-2026-2033.md` (posição em 16/12/2026). Para classificar setor e operação,
 tratar aluguel, operação entre empresas do mesmo grupo e consórcio, e para a data de corte dos
 parâmetros, use a skill `reforma-tributaria`.
 
@@ -192,10 +192,9 @@ usa o regime de 2033, e não a última alíquota do plano da empresa.
 - **2026** é teste (CBS 0,9%, IBS 0,1%), sem efeito econômico para quem cumpre as obrigações
   acessórias; PIS e Cofins seguem integrais (LC 214/2025, art. 348).
 - **2027**: a CBS substitui PIS e Cofins, o IPI vai a zero salvo Zona Franca e o Imposto Seletivo
-  começa (ADCT, art. 126). A alíquota de referência da CBS foi calculada pelo TCU em 28/10/2026
-  (11,3%, ou 11,2% cobrada em 2027 e 2028), mas só vale depois da resolução do Senado, com prazo até
-  15/12/2026. Até lá, use o cálculo do TCU como caso base, com fonte, data e sensibilidade, e nunca
-  como número fixado.
+  começa (ADCT, art. 126). A alíquota de referência da CBS de 2027 está fixada em 10,5% pela
+  Resolução do Senado nº 61/2026, em vigor desde 11/12/2026 (10,4% cobrada em 2027 e 2028, leitura ACTA). O cálculo do TCU,
+  de 11,3%, ficou superado. A de 2028 em diante será fixada ano a ano.
 - **2029–2032**: ICMS e ISS caem a 9/10, 8/10, 7/10 e 6/10 da alíquota, os benefícios de ICMS caem
   junto, e o IBS sobe para repor (ADCT, art. 128).
 - O valor se move pelo **repasse** ao preço, pelo **crédito amplo** sobre as compras e pelo

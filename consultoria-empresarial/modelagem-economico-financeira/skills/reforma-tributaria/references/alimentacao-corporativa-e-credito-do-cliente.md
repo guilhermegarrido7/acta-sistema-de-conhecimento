@@ -32,5 +32,5 @@ parte da receita, efeito no EBITDA).
 
 ## 4. Alíquotas
 
-As alíquotas de IBS e CBS entram como **premissa do modelo**, com a fonte (cálculo do TCU e
-resolução do Comitê Gestor) e a data de corte. Ver o passo 4 da skill.
+As alíquotas de IBS e CBS entram como **premissa do modelo**, com a fonte (Resolução do Senado nº 61/2026 para a CBS e
+resolução do Comitê Gestor para o IBS) e a data de corte. Ver o passo 4 da skill.

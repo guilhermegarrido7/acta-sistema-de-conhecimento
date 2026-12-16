@@ -83,9 +83,9 @@ e que vira peça de ficção no terceiro mês.
 **A premissa tributária muda a partir de 2027.** Em orçamento de 2027 em diante, PIS e Cofins saem
 e entra a CBS, com crédito amplo sobre as compras (salvo uso e consumo pessoal); o IBS fica em 0,1%
 em 2027 e 2028 e cresce de 2029 a 2032, enquanto ICMS e ISS caem a 9/10, 8/10, 7/10 e 6/10 da
-alíquota (ADCT, arts. 126 a 128). A alíquota de referência da CBS de 2027 é fixada pelo Senado até
-15/12/2026: até lá, entra na aba `Premissas` como faixa, com fonte e data, e é trocada pelo número
-oficial. Orce o preço líquido de tributos como driver e compare receita líquida, não bruta, entre o
+alíquota (ADCT, arts. 126 a 128). A alíquota de referência da CBS de 2027 foi fixada pelo Senado em 10,5%
+(Resolução nº 61/2026, de 10/12/2026): entra na aba `Premissas` com a fonte e a data, e a de 2028 em
+diante entra como faixa até a próxima resolução. Orce o preço líquido de tributos como driver e compare receita líquida, não bruta, entre o
 realizado de 2026 e o orçado. Pergunte ao cliente o regime atual de PIS/Cofins (cumulativo ou não
 cumulativo), a receita por tipo de cliente (contribuinte do regime regular, Simples, consumidor
 final, poder público), a política de repasse ao preço, o prazo de pagamento a fornecedores, os meios

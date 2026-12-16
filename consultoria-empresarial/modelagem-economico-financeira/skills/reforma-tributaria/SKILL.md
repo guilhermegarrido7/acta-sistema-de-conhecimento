@@ -5,7 +5,7 @@ description: Mapear os tributos de um alvo a partir de 2027, do setor, da opera�
 
 # Reforma tributária: do setor ao parâmetro, com data de corte
 
-> **Skill atualizada até 17/11/2026.** A posição jurídica e os parâmetros foram conferidos nessa data.
+> **Skill atualizada até 16/12/2026.** A posição jurídica e os parâmetros foram conferidos nessa data.
 > **Toda resposta que usar esta skill abre informando a data de corte** e pede ao usuário que confira
 > a lista "O que conferir antes de usar", ao fim deste arquivo, porque a regulamentação ainda se
 > move. Parâmetro sem data e sem fonte não entra no modelo.
@@ -69,26 +69,29 @@ O IBS é um só, de competência compartilhada de Estados, Municípios e Distrit
 pelo Comitê Gestor (LC 214/2025, art. 1º, I). O calendário detalhado, com artigo, está na reference
 `impostos-e-prejuizos-fiscais/references/transicao-tributaria-2026-2033.md`, seção 1.
 
-## Passo 4: parâmetros, com data e fonte (posição em 17/11/2026)
+## Passo 4: parâmetros, com data e fonte (posição em 16/12/2026)
 
 | Parâmetro | Valor | Status | Fonte |
 |---|---|---|---|
 | CBS de 2026 | 0,9% | Em vigor, ano de teste | LC 214/2025, arts. 343 e 346 |
 | IBS de 2026 | 0,1% | Em vigor, ano de teste | idem |
-| **CBS de referência de 2027** | **11,3468%, arredondado para 11,3%** | **Cálculo do TCU de 28/10/2026. Falta a resolução do Senado (prazo 15/12/2026). Se passar de 22/12, vale o cálculo do TCU** | LC 214/2025, arts. 349 e 353, § 2º; TC 006.529/2026-7 |
-| CBS cobrada em 2027 e 2028 | Referência menos 0,1 ponto percentual, ou seja, 11,2% se a referência ficar em 11,3% | **Leitura ACTA**, sem lei específica da União | LC 214/2025, arts. 14, § 3º, e 347 |
+| **CBS de referência de 2027** | **10,5%** | **Fixada pelo Senado, em vigor desde 11/12/2026.** O TCU tinha calculado 11,3468% (11,3%), e o Senado ficou 0,8 ponto percentual abaixo | Resolução do Senado nº 61/2026, art. 1º (DOU de 11/12/2026); LC 214/2025, art. 349 |
+| CBS cobrada em 2027 e 2028 | Referência menos 0,1 ponto percentual, ou seja, **10,4%** | **Leitura ACTA** da LC 214, confirmada pela imprensa (alíquota-padrão efetiva de 10,4%). Sem lei específica da União | LC 214/2025, arts. 14, § 3º, e 347; Contábeis, 10/12/2026 |
+| CBS de referência de 2028 a 2033 | **Não fixada.** O Senado fixa a referência ano a ano até 2033 | Depende de uma resolução por ano | LC 214/2025, art. 349; Contábeis, 10/12/2026 |
 | IBS de 2027 e 2028 | 0,1% (0,05% estadual e 0,05% municipal) | Em vigor a partir de 2027 | LC 214/2025, art. 344 |
 | IBS de referência de 2029 a 2033 | **Não fixado.** O Comitê Gestor usa 18,7% como parâmetro metodológico | Não é alíquota aplicável | Resolução CGIBS nº 14/2026 (texto não aberto) |
-| Redutor de compras públicas de 2027 | 44,16% | Cálculo do TCU, pendente do Senado | LC 214/2025, arts. 349, III, e 473 |
-| Soma de CBS e IBS de referência | Próxima de 30% (11,3% mais 18,7%) | Conta de comparação publicada na imprensa. **Não é alíquota fixada** | Conjur, 12/11/2026 |
+| Redutor de compras públicas de 2027 | **39,7%** | **Fixado pelo Senado**, com as exceções do art. 472, parágrafo único. O TCU tinha calculado 44,16% | Resolução do Senado nº 61/2026, art. 2º; LC 214/2025, arts. 349, III, 472 e 473 |
+| Soma de CBS e IBS de referência | Próxima de 29% (10,5% mais 18,7%) | Conta ACTA de comparação. **Não é alíquota fixada**, porque os 18,7% do IBS são parâmetro metodológico | Resolução do Senado nº 61/2026; Resolução CGIBS nº 14/2026 |
 | Gatilho de 26,5% | Revisão por lei complementar, não teto | Na avaliação quinquenal | LC 214/2025, art. 475, §§ 10 e 11 |
 | Redução da referência da CBS se a média 2027 e 2028 exceder o teto | A partir de 2030 | Mecanismo legal | LC 214/2025, art. 368 |
-| Alíquotas do Imposto Seletivo de 2027 | Fixadas pela MP 1.399/2026, de 04/11/2026 | Em tramitação | MP 1.399/2026, art. 16 reduz a CBS pela arrecadação do IS |
+| Alíquotas do Imposto Seletivo de 2027 | Fixadas pela MP 1.399/2026, de 04/11/2026. Cobrança prevista a partir de 02/02/2027 | **Em tramitação.** Comissão mista instalada em 02/12/2026 (relator: deputado Reginaldo Lopes). Não localizei a votação | MP 1.399/2026, art. 16 reduz a CBS pela arrecadação do IS |
+| Adiamento da CBS e do IBS de 2027 | ADI 8053 (CNA, CNC e CNT) e ADI 8071 (CNS, noventena da CBS) | **O ministro Toffoli negou a liminar**, em decisão monocrática, a ser referendada no plenário virtual a partir de 17/12/2026. Mérito sem data | JOTA, dez/2026; STF (a conferir no portal) |
 
-**Regra de uso.** Caso base com a CBS de 11,3% e a cobrada de 11,2% em 2027 e 2028, marcada como
-cálculo do TCU pendente do Senado, e sensibilidade para a faixa de 8,8% a 11,3%. Troque pelo número da
-resolução do Senado quando ela sair. O IBS de 2029 em diante entra em faixa, com a fonte e a data, e
-nunca como número oficial.
+**Regra de uso.** Caso base com a CBS de referência de 10,5% e a cobrada de 10,4% em 2027 e 2028, com a
+Resolução do Senado nº 61/2026 como fonte. Para 2028 em diante a referência ainda será fixada ano a ano: mantenha
+10,5% como âncora e rode sensibilidade de 0,8 ponto percentual para cima (11,3%, o cálculo do TCU), que
+é a distância entre o TCU e o Senado e mede quanto a referência pode se mover (leitura ACTA). O IBS de
+2029 em diante entra em faixa, com a fonte e a data, e nunca como número oficial.
 
 ## Passo 5: os mecanismos que movem o valor
 
@@ -147,8 +150,8 @@ neutralizá-lo. Os dois momentos precisam estar separados no modelo.
 
 - PIS e Cofins projetados depois de 2026, ou ICMS e ISS depois de 2032, ou benefício de ICMS no ano
   terminal.
-- 27,91%, 9,21% ou a soma de cerca de 30% tratados como alíquota oficial. A CBS de 11,3% tratada como
-  fixada sem a resolução do Senado.
+- 27,91%, 9,21% ou a soma de cerca de 30% tratados como alíquota oficial. A CBS de 11,3% (cálculo do
+  TCU) ou o redutor de 44,16% usados depois da Resolução do Senado nº 61/2026, que fixou 10,5% e 39,7%.
 - Alíquota aplicada sem classificação NBS ou NCM da linha de receita.
 - Redução de 30% aplicada à pessoa jurídica sem conferir os cinco requisitos do art. 127, § 1º, II.
 - Eliminação de aluguel intercompany sem conferir preço de mercado, crédito, perímetro e regime atual.
@@ -171,10 +174,11 @@ neutralizá-lo. Os dois momentos precisam estar separados no modelo.
 
 Esta skill só vale até a data de corte. Antes de usar, confira:
 
-1. **Resolução do Senado** com a CBS de referência e o redutor de compras públicas (prazo 15/12/2026).
-2. **MP 1.399/2026** e a lei de conversão (Imposto Seletivo e efeito na CBS).
+1. **Próximas resoluções do Senado** com a CBS de referência de 2028 em diante. A de 2027 saiu (Resolução do Senado nº 61/2026).
+2. **MP 1.399/2026** e a lei de conversão (Imposto Seletivo e efeito na CBS). Confira se a comissão mista, instalada em 02/12/2026, votou e se a conversão ocorreu no prazo.
 3. **Atos do CGIBS e da Receita Federal** e os regulamentos (Decreto 12.955/2026; Resolução CGIBS nº 6/2026).
-4. **Decisões do STF e dos TRFs** (Lei 15.270/2025, LC 224/2025, Tema 1.401) e eventuais ações contra a
+4. **Decisões do STF e dos TRFs** (Lei 15.270/2025, LC 224/2025, Tema 1.401), o referendo da decisão de
+   Toffoli nas ADI 8053 e ADI 8071 (adiamento da CBS e do IBS de 2027) e eventuais ações contra a
    LC 214 e a LC 227.
 5. **Novas alterações da LC 214.** A LC 227/2026 mexeu em mais de 700 dispositivos.
 

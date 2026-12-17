@@ -285,7 +285,7 @@ Stress dos extremos, teste do payout e NOPAT top-down vs. bottom-up rodam **de n
 que vai ao cliente**, e não só sobre uma versão anterior. Mudança de cenário depois da revisão reabre
 os três testes. Com seletor de cenário alimentando uma tabela de dados, um script percorre todos os
 cenários, confere balanço e erros e só então salva o arquivo, com o cenário base selecionado.
-Edição e validação do EV: [references/edicao-e-validacao-do-modelo.md](references/edicao-e-validacao-do-modelo.md). Formatação M1 a M12 e conferência após mudança estrutural: [references/padrao-de-formatacao-do-modelo.md](references/padrao-de-formatacao-do-modelo.md).
+Edição e validação do EV: [references/edicao-e-validacao-do-modelo.md](references/edicao-e-validacao-do-modelo.md). Formatação M1 a M48 (inclui o padrão do template v2) e conferência após mudança estrutural: [references/padrao-de-formatacao-do-modelo.md](references/padrao-de-formatacao-do-modelo.md).
 
 ## Uma nota sobre precisão
 

@@ -29,10 +29,13 @@ Duas consequências:
 ## O método preferido: a fórmula dos value drivers
 
 ```
-                NOPAT_terminal × (1 − g/ROIC)
+                NOPAT_(N+1) × (1 − g/ROIC)
 VT  =  ─────────────────────────────────────────
                     (WACC − g)
 ```
+
+`NOPAT_(N+1)` é o NOPAT do **ano seguinte** ao último explícito, não o do ano N. Ver a seção
+"Qual ano entra" adiante.
 
 É a fórmula que o modelo da casa já usa e documenta. A diferença dela para a Gordon simples sobre
 FCF não é cosmética:
@@ -134,6 +137,35 @@ pouco sensível a `g`**, porque o segundo estágio, já com spread comprimido, c
 peso migra para o desconto. Se a sua sensibilidade mostra esse padrão, é sinal de que o modelo está
 construído assim, não de erro.
 
+## Qual ano entra: N+1 na perpetuidade, N no múltiplo de saída
+
+Os dois métodos medem o valor terminal na mesma data, o fim do último ano explícito (N), mas partem
+de métricas de anos diferentes. Misturar as bases é erro mecânico e silencioso.
+
+| Método | Métrica que entra | Por quê |
+|---|---|---|
+| **Perpetuidade** (value drivers ou Gordon) | Do ano **N+1**: `NOPAT_(N+1)` ou `FCF_(N+1)`, que é a métrica do ano N vezes `(1 + g)` | A fórmula `X/(WACC − g)` avalia uma série que começa um período à frente. O primeiro fluxo da perpetuidade é o de N+1 |
+| **Múltiplo de saída** | Do próprio ano **N**: `EBITDA_N` (ou a métrica do múltiplo) | O múltiplo de mercado é preço sobre a métrica dos últimos doze meses. Aplicá-lo à do último ano projetado é a mesma base com que ele foi observado |
+
+Quatro cuidados:
+
+1. **`N+1 = N × (1 + g)` só vale se o ano N for normalizado.** Se o ano N ainda tem giro, CapEx ou
+   margem em movimento, normalize antes. Não faça crescer toda linha por `g`: ver o erro 1 em
+   [references/erros-e-peso-do-terminal.md](references/erros-e-peso-do-terminal.md). Na fórmula dos
+   value drivers o reinvestimento sai de `g/ROIC`, e o problema não aparece.
+2. **Erros típicos e o tamanho deles.** Aplicar Gordon sobre `FCF_N` sem crescer `g` subavalia o VT
+   em `g` (4% de crescimento, 4% a menos). Aplicar o múltiplo LTM sobre `EBITDA_(N+1)` superavalia
+   na mesma proporção.
+3. **Múltiplo forward muda a regra.** Se o múltiplo do setor é sobre o EBITDA do próximo ano (NTM),
+   a métrica é a de N+1. O que importa é casar a base temporal do múltiplo com a da métrica, e
+   declarar qual é. O padrão da casa é LTM, com a métrica de N.
+4. **O múltiplo implícito herda a mesma lógica.** `VT / EBITDA_N` é o múltiplo LTM, comparável ao
+   de mercado. Dividir por `EBITDA_(N+1)` dá o múltiplo forward, cerca de `(1 + g)` menor; não o
+   compare com um múltiplo LTM do setor.
+
+A data de **desconto** é outro assunto, tratado no teste 14: com meio de período, a perpetuidade
+desconta em N − 0,5 e o múltiplo em N.
+
 ## Múltiplo de saída: sanity check, e não método
 
 O modelo da casa traz três variantes de DCF: perpetuidade, múltiplo de mercado e múltiplo de
@@ -151,7 +183,7 @@ os outros valem".
 implícito no seu valor terminal por perpetuidade:
 
 ```
-Múltiplo terminal implícito = VT / EBITDA_terminal
+Múltiplo terminal implícito = VT / EBITDA_N        (base LTM, a do múltiplo de mercado)
 ```
 
 Se ele sair muito fora do que o setor negocia em regime estacionário, uma das duas está errada, e a
@@ -181,9 +213,9 @@ Rode todos antes de aceitar o terminal. É o que distingue um valor terminal de 
 | 7 | **Dias de capital de giro estáveis no terminal** | Capital de giro em movimento na perpetuidade é incoerência: melhoria contínua para sempre. |
 | 8 | **Margem terminal estável e plausível** | Margem que ainda sobe no terminal presume ganho perpétuo. |
 | 9 | Alíquota terminal em regime normal | Benefício fiscal temporário embutido na perpetuidade. Ver `impostos-e-prejuizos-fiscais`. |
-| 10 | Múltiplo terminal implícito comparado ao setor | Divergência grande exige explicação. |
+| 10 | Múltiplo terminal implícito comparado ao setor, na mesma base (LTM ou NTM) | Divergência grande exige explicação. Base diferente cria divergência falsa de `(1 + g)`. |
 | 11 | Peso do VT no EV | Diagnóstico, não sintoma. Ver abaixo. |
-| 12 | **VT medido no ano N é descontado por N anos, não N+1** | Erro mecânico frequente. Se o terminal é calculado sobre o fluxo do ano 6 mas está expresso na data do ano 5, desconte 5 anos. Com convenção de meio de período, ver o teste 14. |
+| 12 | **VT medido no ano N é descontado por N anos, não N+1; e a métrica certa entra em cada método** | Erro mecânico frequente. Se o terminal é calculado sobre o fluxo do ano 6 mas está expresso na data do ano 5, desconte 5 anos. Perpetuidade usa a métrica de N+1; múltiplo de saída usa a de N (seção "Qual ano entra"). Com convenção de meio de período, ver o teste 14. |
 | 13 | **Capital de giro terminal como % constante da receita** | Ver o erro 1 adiante; é o erro que mais subestima valor. |
 | 14 | **Meio de período: o VT descontado na data do último fluxo** | Com os fluxos a meio de período, o terminal por perpetuidade é descontado como o último fluxo (N − 0,5), e o múltiplo de saída é descontado em N. Descontar a perpetuidade em N subavalia o valor. Em período parcial, o primeiro desconto é o parcial ÷ 2 e os seguintes são parcial + n − 0,5. Ver [references/erros-e-peso-do-terminal.md](references/erros-e-peso-do-terminal.md). |
 
